@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER BANNER -->
-<img width="100%" src="assets/banner.svg" alt="Walter Doblado Banner" />
+<img width="100%" src="./banner.svg" alt="Walter Doblado Banner" />
 
 <!-- TYPING TAGLINE -->
 <a href="https://github.com/WalterjDm">
@@ -140,6 +140,6 @@ status: "Open to Software Engineering & Backend roles"
 while (alive) { learn(); build(); ship(); }
 ```
 
-<img src="assets/footer.svg" width="100%" alt="Footer" />
+<img src="./footer.svg" width="100%" alt="Footer" />
 
 </div>
