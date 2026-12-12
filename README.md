@@ -85,6 +85,18 @@ status: "Open to Software Engineering & Backend roles"
 
 ---
 
+### `>_` Certifications
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/762c9c1a-e058-4085-8ffd-fe9aee7e1fb0/public_url">
+  <img src="./ccna-introduction-to-networks.png" width="120" alt="Cisco Networking Academy: CCNA Introduction to Networks" />
+</a>
+
+</div>
+
+---
+
 ### `>_` Featured Projects
 
 <div align="center">
