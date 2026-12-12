@@ -128,7 +128,7 @@ status: "Open to Software Engineering & Backend roles"
 <img src="https://streak-stats.demolab.com?user=WalterjDm&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7&currStreakLabel=7dcfff" alt="Streak stats" />
 
 <!-- Snake: requiere el workflow de GitHub Actions (Platane/snk) -->
-<img src="https://raw.githubusercontent.com/WalterjDm/WalterjDm/output/github-snake-dark.svg" alt="Contribution snake" width="100%" />
+<img src="https://raw.githubusercontent.com/WalterjDm/WalterjDm/output/github-snake-dark.svg?v=1" alt="Contribution snake" width="100%" />
 
 </div>
 
